@@ -21,6 +21,10 @@ class SetoranSukarelaResource extends Resource
     protected static ?string $model = SetoranSukarela::class;
 
     protected static ?string $navigationIcon = 'heroicon-o-rectangle-stack';
+    protected static ?string $navigationGroup = 'Simpanan Sukarela';
+    protected static ?string $modelLabel = 'Simpanan Sukarela';
+    protected static ?string $pluralModelLabel = 'Transaksi Simpanan Sukarela';
+    protected static ?string $title = 'Transaksi Simpanan Sukarela';
 
     public static function form(Form $form): Form
     {

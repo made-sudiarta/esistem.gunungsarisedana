@@ -13,7 +13,16 @@ class Sukarela extends Model
     use HasFactory, softDeletes;
 
     protected $fillable = [
-        'no_rek','tanggal_terdaftar','group_id','member_id','saldo','keterangan'
+        'no_rek',
+        'nama_lengkap',
+        'alamat',
+        'nik',
+        'pekerjaan',
+        'tanggal_terdaftar',
+        'group_id',
+        'member_id',
+        'saldo',
+        'keterangan',
     ];
 
     public function groups(): BelongsTo

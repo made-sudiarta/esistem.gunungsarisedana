@@ -65,5 +65,9 @@ class Member extends Model
     {
         return $this->hasMany(KreditHarian::class, 'member_id', 'id');
     }
-
+    public function simpananBeasiswas(): HasMany
+    {
+        return $this->hasMany(SimpananBeasiswa::class);
+    }
+    
 }

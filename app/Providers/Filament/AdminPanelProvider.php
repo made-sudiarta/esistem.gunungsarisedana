@@ -107,11 +107,13 @@ class AdminPanelProvider extends PanelProvider
                 ->showEmptyPanelOnMobile(false)
             ])
             ->navigationGroups([
-                'Karyawan',
+                'Simpanan Sukarela',
+                'Simpanan Beasiswa',
                 'Simpanan Berjangka',
                 'Pinjaman Bulanan',
                 'Pinjaman Harian',
                 'Keanggotaan',
+                'Karyawan',
                 'Setting',
             ])
             ->viteTheme('resources/css/filament/admin/theme.css');
