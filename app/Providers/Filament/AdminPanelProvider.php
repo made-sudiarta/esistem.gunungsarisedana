@@ -43,7 +43,7 @@ class AdminPanelProvider extends PanelProvider
             ->sidebarCollapsibleOnDesktop()
             ->defaultThemeMode(ThemeMode::Light)
             ->colors([
-                'primary' => Color::Lime,
+                'primary' => Color::Green,
             ])
             ->discoverResources(in: app_path('Filament/Resources'), for: 'App\\Filament\\Resources')
             ->discoverPages(in: app_path('Filament/Pages'), for: 'App\\Filament\\Pages')
@@ -101,8 +101,8 @@ class AdminPanelProvider extends PanelProvider
 
                 AuthUIEnhancerPlugin::make()
                 ->formPanelPosition('right')
-                ->formPanelWidth('90%')
-                ->emptyPanelBackgroundImageUrl(asset('images/auth-illustration.png'))
+                ->formPanelWidth('50%')
+                ->emptyPanelBackgroundImageUrl(asset('images/auth-illustration3.png'))
                 ->emptyPanelBackgroundImageOpacity('100%')
                 ->showEmptyPanelOnMobile(false)
             ])
