@@ -1,3 +1,4 @@
+
 @import '../../../../vendor/filament/filament/resources/css/theme.css';
 
 @config 'tailwind.config.js';
@@ -5,39 +6,68 @@
 @source '../../../../app/Filament/**/*.php';
 @source '../../../../resources/views/filament/**/*.blade.php';
 @source '../../../../vendor/diogogpinto/filament-auth-ui-enhancer/resources/**/*.blade.php';
-/* Mobile */
-.fi-simple-header {
-    width: 100% !important;
-    align-items: center !important;
-    justify-content: center !important;
-    text-align: center !important;
-}
 
-.fi-simple-header a.fi-logo,
-.fi-simple-header .fi-logo {
+/* ========================================
+   LOGIN PAGE - LOGO & BRAND CENTER
+======================================== */
+
+.fi-simple-header {
     display: flex !important;
     width: 100% !important;
     justify-content: center !important;
     align-items: center !important;
-    margin-left: 30px !important;
-    margin-right: auto !important;
     text-align: center !important;
-    margin-top:0px; 
 }
 
-.fi-simple-header a.fi-logo > *,
-.fi-simple-header .fi-logo > * {
-    display: block !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+.fi-simple-header .fi-logo {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10px !important;
+    width: auto !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+    padding-bottom: 20px !important;
 }
 
-.fi-simple-header svg {
+/* Logo koperasi */
+.fi-simple-header .fi-logo img {
     display: block !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
+    width: auto !important;
+    height: 55px !important;
+    object-fit: contain !important;
+    margin: 0 auto !important;
 }
+
+/* Brand name */
+.fi-simple-header .fi-logo,
+.fi-simple-header .fi-logo * {
+    text-align: center !important;
+}
+
+.fi-simple-header .fi-logo {
+    color: #166534 !important;
+    font-weight: 700 !important;
+}
+/* ========================================
+   LOGIN PAGE - MOBILE
+======================================== */
+
 @media (max-width: 768px) {
+
+    .fi-simple-header {
+        width: 100% !important;
+        justify-content: center !important;
+    }
+
+    .fi-simple-header .fi-logo {
+        /* width: 100% !important; */
+        justify-content: center !important;
+        margin: 0 auto !important;
+    }
+
     .fi-simple-main {
         width: min(92vw, 430px) !important;
         min-height: auto !important;
@@ -48,11 +78,13 @@
         padding: 3rem 2rem !important;
         min-height: auto !important;
     }
-    .fi-simple-header .fi-logo  {
-        /* margin:0px auto !important; */
-        margin-left:30px !important;
-    }
 }
+
+
+/* ========================================
+   STATISTIK ANGGOTA
+======================================== */
+
 .stat-anggota {
     position: relative;
     overflow: hidden;
@@ -70,6 +102,7 @@
     background-color: currentColor;
 
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M2.25 6.75A2.25 2.25 0 0 1 4.5 4.5h15a2.25 2.25 0 0 1 2.25 2.25v10.5A2.25 2.25 0 0 1 19.5 19.5h-15a2.25 2.25 0 0 1-2.25-2.25V6.75Zm3.75 1.5a.75.75 0 0 0 0 1.5h12a.75.75 0 0 0 0-1.5H6Zm0 3a.75.75 0 0 0 0 1.5h4.5a.75.75 0 0 0 0-1.5H6Zm8.25 3a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z'/%3E%3C/svg%3E");
+
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='black'%3E%3Cpath d='M2.25 6.75A2.25 2.25 0 0 1 4.5 4.5h15a2.25 2.25 0 0 1 2.25 2.25v10.5A2.25 2.25 0 0 1 19.5 19.5h-15a2.25 2.25 0 0 1-2.25-2.25V6.75Zm3.75 1.5a.75.75 0 0 0 0 1.5h12a.75.75 0 0 0 0-1.5H6Zm0 3a.75.75 0 0 0 0 1.5h4.5a.75.75 0 0 0 0-1.5H6Zm8.25 3a2.25 2.25 0 1 0 0-4.5 2.25 2.25 0 0 0 0 4.5Z'/%3E%3C/svg%3E");
 
     -webkit-mask-size: contain;
@@ -94,4 +127,29 @@
 
 .stat-anggota-danger {
     color: #dc2626;
+}
+
+
+/* ========================================
+   AUTH UI ENHANCER
+   PRIMARY: GREEN
+======================================== */
+
+.custom-auth-wrapper {
+    background: #f0fdf4;
+}
+
+.custom-auth-empty-panel {
+    background-color: #f0fdf4;
+}
+
+.custom-auth-form-panel {
+    background-color: #ffffff;
+}
+
+.custom-auth-form-wrapper {
+    width: 100%;
+    max-width: 440px;
+    margin-inline: auto;
+    padding: 2rem;
 }

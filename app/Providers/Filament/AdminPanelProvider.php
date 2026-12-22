@@ -38,8 +38,8 @@ class AdminPanelProvider extends PanelProvider
             ->registration()
             ->font('Poppins')
             ->brandName('KSP. Gunung Sari')
-            // ->brandLogo(fn () => view('filament.admin.logo'))
-            ->brandLogoHeight('2rem')
+            ->brandLogo(asset('images/logoksp3.png'))
+            ->brandLogoHeight('3.5 rem')
             ->sidebarCollapsibleOnDesktop()
             ->defaultThemeMode(ThemeMode::Light)
             ->colors([
